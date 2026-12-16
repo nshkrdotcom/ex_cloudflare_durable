@@ -15,12 +15,12 @@ config, workspace contracts, dependency resolver files, internal modularity
 contracts, tests, or repo-local QC commands.
 
 Current Cloudflare Durable Object runtime implementation work is in
-`/home/home/p/g/n/cf_ex`, including `apps/cf_durable`. Phases that need
+`cf_ex`, including `apps/cf_durable`. Phases that need
 compiled Durable Object runtime proof use that repository while this repository
 records the moved target state and absence of local runtime substrate.
 
 Phase 5 target-posture and sandbox-attach proof is executable in
-`/home/home/p/g/n/cf_ex/apps/cf_durable`. This repository remains a
+`cf_ex/apps/cf_durable`. This repository remains a
 non-executable pointer and must not be treated as a source of Cloudflare
 binding names, object ids, deployment env, workspace secrets, target
 credentials, attach grants, or posture materialization.
@@ -38,7 +38,7 @@ environment variables, token files, Cloudflare bindings, workspace secrets, or
 deployment secrets as governed authority. It also cannot atomize external
 target/provider input or contain regex-bearing executable code. The active
 Cloudflare Durable Object runtime proof remains in
-`/home/home/p/g/n/cf_ex/apps/cf_durable`.
+`cf_ex/apps/cf_durable`.
 
 ## ATOM-32 atom cleanup evidence
 
@@ -59,7 +59,7 @@ The required local atom-safety result is therefore absence proof:
   exist in this repository.
 
 Runtime Durable Object atom and state coverage belongs to
-`/home/home/p/g/n/cf_ex/apps/cf_durable`. Future executable code added to this
+`cf_ex/apps/cf_durable`. Future executable code added to this
 repository must first add a tracked Mix project, source tests, fixed-string
 atom and regex-free scans, and the required package placement registrations
 before it can satisfy governed runtime release evidence.
